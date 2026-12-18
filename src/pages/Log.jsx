@@ -2,18 +2,22 @@
 import { FcGoogle, FcLeft } from "react-icons/fc";
 import { Link } from "react-router-dom";
 
-function Signup() {
+function Login() {
+  console.log('')
   const handleGoogleLogin = () => {
-    window.open("https://serverside.kocart.online/auth/google/client", "_self");
-    //  window.open("http://localhost:5001/auth/google/client", "_self");
-  }; 
+     window.open(`${import.meta.env.VITE_API_URL}/auth/google/employee`, "_self");
+
+  };
 
   return (
     <div className="flex flex-col items-center justify-center min-h-screen bg-gray-100">
-  <div className="bg-white p-8 rounded-2xl shadow-md text-center w-80"> 
+  <div className="bg-white p-8 rounded-2xl shadow-md text-center w-80">
     <Link to="/" className="text-left text-black mb-6">
         <FcLeft size={25} />
-      </Link>
+      </Link> 
+    <h2 className="font-semibold text-black-800 ">
+      LOGIN
+    </h2>
     <h2 className="text-4xl font-semibold border-b border-gray-800  mb-3 text-gray-800 ">
       Login
     </h2>
@@ -32,4 +36,4 @@ function Signup() {
   );
 }
 
-export default Signup;
+export default Login;
