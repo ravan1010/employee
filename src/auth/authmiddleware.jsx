@@ -38,7 +38,7 @@ const useAdminAuth = () => {
         setemployee(null);
 
         console.log(data)
-
+   
         
         if (status === 401 && data?.authenticatedRequired) {
           window.location.replace("/login");
