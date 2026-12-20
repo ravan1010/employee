@@ -9,7 +9,7 @@ function Verify() {
   useEffect(() => {
     
     api
-      .get("/auth/admin/cookie") // cookie auto sent
+      .get("/auth/employee/cookie") // cookie auto sent
       .then((res) => {
         console.log("User:", res.data);
         navigate("/")
@@ -17,7 +17,7 @@ function Verify() {
       .catch(() => {
         navigate("/login");
       })
-  }, []);
+  }, []);  
 
   return <h2>Logging you in...</h2>;
 }
