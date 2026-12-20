@@ -35,14 +35,15 @@ const useAdminAuth = () => {
 
         setAdmin(null);
         setemployee(null);
+
+        
+        if (status === 401 && data?.authenticatedRequired) {
+          window.location.replace("/login");
+          return;
+        }
        
         if (status === 403 && data?.BusinessmailRequired) {
           window.location.replace("/business-mail");
-          return;
-        }
-
-        if (status === 401 && data?.authenticatedRequired) {
-          window.location.replace("/login");
           return;
         }
 
