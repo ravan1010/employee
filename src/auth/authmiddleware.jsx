@@ -27,6 +27,7 @@ const useAdminAuth = () => {
         setemployee(res.data.employee || null);
         setError(null);
 
+
       } catch (error) {
         if (!active) return;
 
@@ -36,11 +37,13 @@ const useAdminAuth = () => {
         setAdmin(null);
         setemployee(null);
 
+        console.log(data)
+
         
         if (status === 401 && data?.authenticatedRequired) {
           window.location.replace("/login");
           return;
-        }
+        }  
        
         if (status === 403 && data?.BusinessmailRequired) {
           window.location.replace("/business-mail");
