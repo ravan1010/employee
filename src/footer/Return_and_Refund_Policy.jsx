@@ -1,167 +1,144 @@
+
 import React from "react";
 
 const ReturnRefundPolicy = () => {
   return (
-    <div
-      style={{
-        maxWidth: "900px",
-        margin: "auto",
-        padding: "20px",
-        lineHeight: "1.6",
-      }}
-    >
-      <h1>Cancellation & Payment Policy</h1>
+    <div className="min-h-screen bg-gray-50 px-4 py-10">
+      <div className="mx-auto max-w-4xl rounded-2xl bg-white p-6 shadow-sm md:p-10">
 
-      <p>
-        This Cancellation & Payment Policy explains how cancellations, booking
-        charges, and cash payments are handled for Goods Auto and delivery
-        services provided through Kocart.
-      </p>
+        {/* Header */}
+        <div className="mb-8 border-b border-gray-200 pb-6">
+          <h1 className="text-3xl font-bold text-gray-900">
+            Return & Refund Policy
+          </h1>
 
-      <h2>1. Goods Auto Service</h2>
+          <p className="mt-2 text-sm font-medium text-indigo-600">
+            Degital Attendance
+          </p>
 
-      <p>
-        Kocart provides Goods Auto and delivery services for transporting
-        goods, parcels, and other permitted items from a pickup location to a
-        drop-off location.
-      </p>
+          <p className="mt-3 text-sm text-gray-500">
+            Effective Date: December 20, 2026
+          </p>
+        </div>
 
-      <p>
-        Since this is a transportation and delivery service, there is no
-        product return or product refund process.
-      </p>
+        <div className="space-y-8">
 
-      <h2>2. Cash Payment</h2>
+          {/* 1 */}
+          <section>
+            <h2 className="mb-3 text-lg font-semibold text-gray-900">
+              1. Introduction
+            </h2>
 
-      <p>
-        Customers may be required to pay the applicable service or delivery
-        amount directly to the assigned Goods Auto or delivery partner in
-        cash.
-      </p>
+            <p className="text-sm leading-7 text-gray-600">
+              Welcome to Degital Attendance. This Return & Refund Policy
+              explains our payment and refund practices for employees
+              using the Degital Attendance employee application.
+            </p>
+          </section>
 
-      <ul>
-        <li>
-          The customer should pay the agreed or displayed service amount.
-        </li>
-        <li>
-          The delivery partner may collect the applicable amount after or
-          during completion of the service, depending on the booking.
-        </li>
-        <li>
-          Customers should verify the amount before making payment.
-        </li>
-        <li>
-          Kocart does not treat cash collected by the delivery partner
-          as a product purchase.
-        </li>
-      </ul>
+          {/* 2 */}
+          <section>
+            <h2 className="mb-3 text-lg font-semibold text-gray-900">
+              2. No Employee Payments
+            </h2>
 
-      <h2>3. Booking Cancellation</h2>
+            <p className="text-sm leading-7 text-gray-600">
+              The Degital Attendance employee application is provided
+              to employees without requiring any direct payment.
+              Employees are not required to purchase subscriptions,
+              pay registration fees, or make payments to use
+              employee attendance features.
+            </p>
+          </section>
 
-      <h3>Before Driver Acceptance</h3>
+          {/* 3 */}
+          <section>
+            <h2 className="mb-3 text-lg font-semibold text-gray-900">
+              3. No Refunds Applicable
+            </h2>
 
-      <p>
-        A customer may cancel a booking before a Goods Auto or delivery partner
-        accepts the booking, subject to the applicable cancellation rules.
-      </p>
+            <p className="text-sm leading-7 text-gray-600">
+              Since employees do not make payments to use the
+              Degital Attendance employee application, there are
+              no employee payments eligible for refunds.
+              Therefore, a refund process does not apply to
+              employee accounts.
+            </p>
+          </section>
 
-      <h3>After Driver Acceptance</h3>
+          {/* 4 */}
+          <section>
+            <h2 className="mb-3 text-lg font-semibold text-gray-900">
+              4. Business Subscription Payments
+            </h2>
 
-      <p>
-        If a booking is cancelled after a delivery partner has accepted the
-        booking, cancellation charges may apply depending on the stage of the
-        booking and the work already performed by the delivery partner.
-      </p>
+            <p className="text-sm leading-7 text-gray-600">
+              Any subscription or service payments made by a business
+              administrator are separate from the employee application.
+              Such payments are governed by the applicable business
+              subscription terms and refund policy.
+            </p>
+          </section>
 
-      <h3>After Pickup</h3>
+          {/* 5 */}
+          <section>
+            <h2 className="mb-3 text-lg font-semibold text-gray-900">
+              5. Employee Support
+            </h2>
 
-      <p>
-        Once the delivery partner has collected the goods or started the
-        delivery, cancellation may not be permitted. Any applicable charges
-        may remain payable by the customer.
-      </p>
+            <p className="text-sm leading-7 text-gray-600">
+              If you experience issues with your employee account,
+              attendance records, login, or application functionality,
+              please contact your business administrator or
+              Degital Attendance support team.
+            </p>
+          </section>
 
-      <h2>4. Customer Not Available</h2>
+          {/* 6 */}
+          <section>
+            <h2 className="mb-3 text-lg font-semibold text-gray-900">
+              6. Policy Updates
+            </h2>
 
-      <p>
-        Customers should be available at the pickup and drop-off locations
-        provided during booking.
-      </p>
+            <p className="text-sm leading-7 text-gray-600">
+              Degital Attendance reserves the right to update
+              this policy when necessary. Updated versions will
+              be published on our platform.
+            </p>
+          </section>
 
-      <p>
-        If the customer or recipient is unavailable, provides an incorrect
-        location, refuses to accept the goods, or otherwise prevents completion
-        of the delivery, additional waiting, cancellation, or service charges
-        may apply where applicable.
-      </p>
+          {/* 7 */}
+          <section>
+            <h2 className="mb-3 text-lg font-semibold text-gray-900">
+              7. Contact Us
+            </h2>
 
-      <h2>5. Incorrect Pickup or Drop-off Information</h2>
+            <p className="text-sm leading-7 text-gray-600">
+              For questions regarding this Return & Refund Policy,
+              please contact our support team.
+            </p>
 
-      <p>
-        Customers are responsible for providing accurate pickup and drop-off
-        information.
-      </p>
+            <div className="mt-3 space-y-2 text-sm text-gray-700">
+              <p>
+                <strong>Platform:</strong> Degital Attendance
+              </p>
+              <p>
+                <strong>Email:</strong> degitalattendance01@gmail.com
+              </p>
+            </div>
+          </section>
 
-      <p>
-        If incorrect information causes additional travel, waiting time, or
-        other costs, the customer may be responsible for the applicable
-        additional charges.
-      </p>
+        </div>
 
-      <h2>6. Payment Disputes</h2>
+        {/* Footer */}
+        <div className="mt-10 border-t border-gray-200 pt-6">
+          <p className="text-center text-xs text-gray-400">
+            © {new Date().getFullYear()} Degital Attendance.
+            All rights reserved.
+          </p>
+        </div>
 
-      <p>
-        If a customer believes that an incorrect amount was collected, the
-        customer should contact Kocart support as soon as possible and
-        provide the relevant booking information.
-      </p>
-
-      <p>
-        We may review booking records, payment information, and other available
-        information to investigate the dispute.
-      </p>
-
-      <h2>7. No Product Return or Refund</h2>
-
-      <p>
-        Goods Auto bookings are transportation and delivery services and do not
-        involve the sale of products by Kocart.
-      </p>
-
-      <p>
-        Therefore, product returns and product refunds do not apply to Goods
-        Auto bookings.
-      </p>
-
-      <p>
-        Any cancellation, overpayment, incorrect charge, or payment dispute
-        will be handled according to the circumstances of the particular
-        booking.
-      </p>
-
-      <h2>8. Delivery Partner Responsibilities</h2>
-
-      <p>
-        Delivery partners are expected to collect only the applicable amount
-        associated with the booking and should not request unauthorized
-        additional payments from customers.
-      </p>
-
-      <p>
-        Customers should contact Kocart if they believe a delivery
-        partner has requested an incorrect or unauthorized amount.
-      </p>
-
-      <h2>9. Contact Us</h2>
-
-      <p>
-        If you have questions regarding cancellation, payment, or a Goods Auto
-        booking, contact us:
-      </p>
-
-      <p>
-        <strong>Phone:</strong> 8088303214
-      </p>
+      </div>
     </div>
   );
 };
