@@ -32,11 +32,11 @@ const EmployeeDashboard = () => {
   }, []);
 
   return (
-    <div className="min-h-screen bg-gray-50">
-      <EmployeeNavbar />
+     <div className="bg-gray-50 px-4 py-6 sm:px-6 lg:px-8 xl:px-10">
+    <div className="mx-auto max-w-4xl">
 
-      <main className="px-4 py-6 pb-28 md:ml-60 md:px-8 md:py-10 md:pb-10 lg:ml-64">
-        <div className="mx-auto max-w-4xl">
+
+   <div className="mx-auto max-w-4xl">
 
           <div className="mb-6">
             <h1 className="text-2xl font-bold text-gray-900 sm:text-3xl">
@@ -127,7 +127,7 @@ const EmployeeDashboard = () => {
           </p>
 
         </div>
-      </main>
+      </div>
     </div>
   );
 };

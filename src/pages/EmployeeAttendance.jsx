@@ -321,10 +321,15 @@ const EmployeeAttendance = () => {
 
   return (
     <>
-      <EmployeeNavbar />
 
-      <main className="min-h-screen bg-gray-50 px-4 py-6 pb-28 sm:px-6 md:ml-60 md:pb-8 lg:ml-64 lg:px-8">
-
+  <main className="
+  min-h-screen
+  px-4
+  sm:px-6
+  lg:px-8
+  xl:px-10
+  py-6
+">
         <div className="mx-auto max-w-3xl">
 
           {/* HEADER */}

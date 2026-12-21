@@ -15,17 +15,24 @@ import ContactInformationPolicy from "./footer/ContactInformationPolicy.jsx";
 import Layout from "./componets/Layout.jsx";
 
 
-function App() {
+function App(admin, refreshAuth) {
   return (
     <Router>
       <Routes>
 
           <Route path="/login" element={<Login />} />
           <Route path="/employee-auth-success" element={<Verify />} />
-
-          <Route element={<Layout />}>
           <Route path="/business-mail" element={<EmployeeBusinessLogin />} />
+
           <Route element={<Protected />}>
+<Route
+  element={
+    <Layout
+      admin={admin}
+      refreshAuth={refreshAuth}
+    />
+  }
+>
             <Route path='/' element={<EmployeeAttendance />} />
             <Route path="/dashboard" element={<EmployeeDashboard />} />
           </Route>

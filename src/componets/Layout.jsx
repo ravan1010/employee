@@ -1,18 +1,21 @@
-
 import React from "react";
 import { Outlet } from "react-router-dom";
 import Footer from "./Footer";
+import EmployeeNavbar from "./EmployeeNavbar";
 
-const Layout = () => {
+const Layout = ({ admin, refreshAuth }) => {
   return (
-    <div className="flex min-h-screen flex-col">
+    <div className="min-h-screen flex flex-col">
 
-      {/* Page Content */}
-      <main className="flex-1">
+      <EmployeeNavbar
+        admin={admin}
+        refreshAuth={refreshAuth}
+      />
+
+      <div className="flex-1">
         <Outlet />
-      </main>
+      </div>
 
-      {/* Common Footer */}
       <Footer />
 
     </div>
