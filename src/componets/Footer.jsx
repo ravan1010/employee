@@ -4,6 +4,14 @@ import { Link } from "react-router-dom";
 import { Download, Smartphone } from "lucide-react";
 
 const Footer = () => {
+
+  const APK_DOWNLOAD_URL =
+    "https://drive.google.com/uc?export=download&id=1inVGbD_iaeM_Y2wFQv6YoBcxB5au41Nk";
+
+  const handleDownload = () => {
+    window.open(APK_DOWNLOAD_URL, "_blank");
+  };
+
   return (
     <footer className="border-t border-gray-200 bg-white">
       <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
@@ -22,14 +30,13 @@ const Footer = () => {
               Smart Employee Attendance Management.
             </p>
 
-            <a
-              href="/downloads/degital.apk"
-              download="Degital.apk"
+            <button
+              onClick={handleDownload}
               className="inline-flex items-center gap-3 mt-5 rounded-xl bg-blue-600 px-6 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-blue-700 active:scale-95"
             >
               <Download size={20} />
               Download Android App
-            </a>
+            </button>
 
           </div>
 
