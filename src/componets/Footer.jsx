@@ -20,14 +20,11 @@ const Footer = () => {
               <span className="text-indigo-600">Attendance</span>
             </h2>
 
-            <p className="mt-2 text-sm text-gray-500">
+            <p className="mt-2 text-sm text-gray-500 mb-10">
               Smart Employee Attendance Management.
             </p>
-          </div>
 
-          {/* Download App */}
-          <div className="flex justify-center">
-            <a
+             <a
               href={APK_DOWNLOAD_URL}
               target="_blank"
               rel="noopener noreferrer"
@@ -37,6 +34,9 @@ const Footer = () => {
               Download Android App
             </a>
           </div>
+
+          {/* Download App */}
+          
 
           {/* Policy Links */}
           <div className="flex flex-wrap justify-center gap-x-5 gap-y-3 text-sm md:justify-end">
