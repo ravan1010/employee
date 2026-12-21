@@ -8,10 +8,10 @@ const Footer = () => {
     "https://drive.google.com/uc?export=download&id=1inVGbD_iaeM_Y2wFQv6YoBcxB5au41Nk";
 
   return (
-    <footer className="mt-auto border-t border-gray-200 bg-white lg:px-100 md:px-10">
+    <footer className="mt-auto border-t border-gray-200 bg-white">
       <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
 
-        <div className="grid grid-cols-1 gap-8 md:grid-cols-3 md:items-center">
+        <div className="grid grid-cols-1 gap-8 md:grid-cols-2 px-25  md:items-center">
 
           {/* Brand */}
           <div className="text-center md:text-left">
@@ -34,8 +34,6 @@ const Footer = () => {
               Download Android App
             </a>
           </div>
-
-          {/* Download App */}
           
 
           {/* Policy Links */}
