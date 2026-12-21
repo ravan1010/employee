@@ -51,7 +51,7 @@ const Footer = () => {
             </Link>
 
             <Link
-              to="https://www.kocart.online"
+              to="https://www.degitalattendance.online"
               className="text-gray-500 transition hover:text-indigo-600"
             >
               Business
