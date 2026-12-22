@@ -5,7 +5,11 @@ import { Download, Smartphone, ShieldCheck } from "lucide-react";
 
 const Footer = () => {
   const APK_DOWNLOAD_URL =
-    "https://drive.google.com/uc?export=download&id=1inVGbD_iaeM_Y2wFQv6YoBcxB5au41Nk";
+    "https://drive.google.com/uc?export=download&id=1g1Tmsf9PT7K3S2ShJcXDDfIwYP-C5J0G";
+
+  const handleDownload = () => {
+    window.open(APK_DOWNLOAD_URL, "_blank");
+  };
 
   return (
     <footer className="mt-auto border-t border-gray-200 bg-white">
@@ -24,15 +28,13 @@ const Footer = () => {
               Smart Employee Attendance Management.
             </p>
 
-             <a
-              href={APK_DOWNLOAD_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-xl bg-indigo-600 px-5 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-indigo-700 active:scale-95"
+            <button
+              onClick={handleDownload}
+              className="inline-flex items-center gap-3 mt-5 rounded-xl bg-blue-600 px-6 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-blue-700 active:scale-95"
             >
-              <Download size={18} />
+              <Download size={20} />
               Download Android App
-            </a>
+            </button>
           </div>
           
 
