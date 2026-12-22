@@ -1,10 +1,8 @@
 
 import { useState } from "react";
 import api from "../api";
-import { useNavigate } from "react-router-dom";
 
 const EmployeeBusinessLogin = () => {
-  const navigate = useNavigate();
 
   const [email, setEmail] = useState("");
   const [Department, setDepartment] = useState("");
@@ -30,9 +28,12 @@ const EmployeeBusinessLogin = () => {
         }
       );
 
-      setMessage(res.data.message);
-
-      navigate("/", { replace: true });
+     if (res.data.success) {
+      // Redirect after successful API response
+      window.location.replace("/");
+    } else {
+      console.log(res.data)
+    }
 
     } catch (error) {
       setMessage(
