@@ -5,7 +5,7 @@ import { Download, Smartphone, ShieldCheck } from "lucide-react";
 
 const Footer = () => {
   const APK_DOWNLOAD_URL =
-    "https://drive.google.com/uc?export=download&id=1g1Tmsf9PT7K3S2ShJcXDDfIwYP-C5J0G";
+    "https://drive.google.com/uc?export=download&id=1my6dHMB5omN3BYD2ReHVNAGHxE10qyKX";
 
   const handleDownload = () => {
     window.open(APK_DOWNLOAD_URL, "_blank");
